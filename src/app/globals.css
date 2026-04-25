@@ -62,6 +62,14 @@
   --color-on-canvas: var(--color-ink);
   --color-muted: var(--color-stone);
   --color-accent: var(--color-saddle);
+
+  /* Layout + motion tokens (used by site header / menu overlay) */
+  --header-height: 68px;
+  --viewport-gutter: clamp(1.25rem, 3vw, 2.5rem);
+  --ease-authority: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-reveal: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-quiet: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);
 }
 
 html.lenis,
@@ -93,11 +101,16 @@ h4,
   letter-spacing: -0.01em;
 }
 
-.eyebrow {
+.eyebrow,
+.text-eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
+}
+
+.text-eyebrow {
+  color: var(--color-stone);
 }
 
 .script {
