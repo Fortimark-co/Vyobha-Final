@@ -5,11 +5,26 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
         display: ["var(--font-display)", "serif"],
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+        script: ["var(--font-script)", "cursive"],
+        signature: ["var(--font-signature)", "cursive"],
       },
       colors: {
+        paper: "var(--color-paper)",
+        cream: "var(--color-cream)",
+        sand: "var(--color-sand)",
+        bone: "var(--color-bone)",
         ink: "var(--color-ink)",
+        coal: "var(--color-coal)",
+        saddle: {
+          DEFAULT: "var(--color-saddle)",
+          soft: "var(--color-saddle-soft)",
+        },
+        stone: "var(--color-stone)",
+        mist: "var(--color-mist)",
+        // semantic aliases
         canvas: "var(--color-canvas)",
         muted: "var(--color-muted)",
         accent: "var(--color-accent)",

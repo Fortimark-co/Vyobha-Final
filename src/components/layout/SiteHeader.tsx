@@ -15,9 +15,9 @@ const NAV = [
 export function SiteHeader() {
   const pathname = usePathname();
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
+    <header className="fixed inset-x-0 top-0 z-50 text-ink">
       <nav className="flex items-center justify-between px-6 py-5 md:px-10">
-        <Link href="/" className="text-sm tracking-[0.2em] uppercase">
+        <Link href="/" className="font-display text-xl tracking-tight">
           Vyobha
         </Link>
         <ul className="hidden gap-8 md:flex">
@@ -26,7 +26,7 @@ export function SiteHeader() {
               <Link
                 href={item.href}
                 className={clsx(
-                  "text-xs uppercase tracking-[0.18em] transition-opacity",
+                  "eyebrow transition-opacity",
                   pathname === item.href ? "opacity-100" : "opacity-60 hover:opacity-100",
                 )}
               >
